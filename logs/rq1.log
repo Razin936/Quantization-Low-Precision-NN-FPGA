@@ -1,0 +1,47 @@
+nohup: ignoring input
+/home/shale/finn/deps/brevitas/src/brevitas/graph/equalize.py:70: UserWarning: fast_hadamard_transform package not found, using standard pytorch kernels
+  warnings.warn("fast_hadamard_transform package not found, using standard pytorch kernels")
+  epoch 1/10 done
+  epoch 2/10 done
+  epoch 3/10 done
+  epoch 4/10 done
+  epoch 5/10 done
+  epoch 6/10 done
+  epoch 7/10 done
+  epoch 8/10 done
+  epoch 9/10 done
+  epoch 10/10 done
+RESULT {"net": "TFC", "method": "fp32", "w": 32, "a": 32, "acc": 97.51, "epochs": 10, "seconds": 31, "time": "2026-11-20 09:52"}
+/home/shale/finn/.venv/lib/python3.12/site-packages/torch/_tensor.py:1645: UserWarning: Named tensors and all their associated APIs are an experimental feature and subject to change. Please do not use them for anything important until they are released as stable. (Triggered internally at /pytorch/c10/core/TensorImpl.h:1939.)
+  return super().rename(names)
+RESULT {"net": "TFC", "method": "ptq-minmax", "w": 8, "a": 8, "acc": 97.52, "seconds": 1, "onnx": "rq1/tfc_ptq-minmax_w8a8_export.onnx", "time": "2026-11-20 09:52"}
+RESULT {"net": "TFC", "method": "ptq-gptq", "w": 8, "a": 8, "acc": 97.51, "seconds": 3, "onnx": "rq1/tfc_ptq-gptq_w8a8_export.onnx", "time": "2026-11-20 09:52"}
+  epoch 1/5 done
+  epoch 2/5 done
+  epoch 3/5 done
+  epoch 4/5 done
+  epoch 5/5 done
+RESULT {"net": "TFC", "method": "qat", "w": 8, "a": 8, "acc": 97.55, "epochs": 5, "seconds": 31, "onnx": "rq1/tfc_qat_w8a8_export.onnx", "time": "2026-11-20 09:53"}
+RESULT {"net": "TFC", "method": "ptq-minmax", "w": 4, "a": 4, "acc": 97.27, "seconds": 2, "onnx": "rq1/tfc_ptq-minmax_w4a4_export.onnx", "time": "2026-11-20 09:53"}
+RESULT {"net": "TFC", "method": "ptq-gptq", "w": 4, "a": 4, "acc": 97.17, "seconds": 3, "onnx": "rq1/tfc_ptq-gptq_w4a4_export.onnx", "time": "2026-11-20 09:53"}
+  epoch 1/5 done
+  epoch 2/5 done
+  epoch 3/5 done
+  epoch 4/5 done
+  epoch 5/5 done
+RESULT {"net": "TFC", "method": "qat", "w": 4, "a": 4, "acc": 97.49, "epochs": 5, "seconds": 33, "onnx": "rq1/tfc_qat_w4a4_export.onnx", "time": "2026-11-20 09:54"}
+RESULT {"net": "TFC", "method": "ptq-minmax", "w": 2, "a": 2, "acc": 15.47, "seconds": 1, "onnx": "rq1/tfc_ptq-minmax_w2a2_export.onnx", "time": "2026-11-20 09:54"}
+RESULT {"net": "TFC", "method": "ptq-gptq", "w": 2, "a": 2, "acc": 54.46, "seconds": 2, "onnx": "rq1/tfc_ptq-gptq_w2a2_export.onnx", "time": "2026-11-20 09:54"}
+  epoch 1/5 done
+  epoch 2/5 done
+  epoch 3/5 done
+  epoch 4/5 done
+  epoch 5/5 done
+RESULT {"net": "TFC", "method": "qat", "w": 2, "a": 2, "acc": 85.12, "epochs": 5, "seconds": 32, "onnx": "rq1/tfc_qat_w2a2_export.onnx", "time": "2026-11-20 09:54"}
+  epoch 1/5 done
+  epoch 2/5 done
+  epoch 3/5 done
+  epoch 4/5 done
+  epoch 5/5 done
+RESULT {"net": "TFC", "method": "qat", "w": 2, "a": 1, "acc": 19.13, "epochs": 5, "seconds": 27, "onnx": "rq1/tfc_qat_w2a1_export.onnx", "time": "2026-11-20 09:55"}
+ALL DONE

@@ -1,0 +1,35 @@
+/home/shale/finn/deps/brevitas/src/brevitas/graph/equalize.py:70: UserWarning: fast_hadamard_transform package not found, using standard pytorch kernels
+  warnings.warn("fast_hadamard_transform package not found, using standard pytorch kernels")
+/home/shale/finn/.venv/lib/python3.12/site-packages/torch/_tensor.py:1645: UserWarning: Named tensors and all their associated APIs are an experimental feature and subject to change. Please do not use them for anything important until they are released as stable. (Triggered internally at /pytorch/c10/core/TensorImpl.h:1939.)
+  return super().rename(names)
+  epoch 1/30 done
+  epoch 2/30 done
+  epoch 3/30 done
+  epoch 4/30 done
+  epoch 5/30 done
+  epoch 6/30 done
+  epoch 7/30 done
+  epoch 8/30 done
+  epoch 9/30 done
+  epoch 10/30 done
+  epoch 11/30 done
+  epoch 12/30 done
+  epoch 13/30 done
+  epoch 14/30 done
+  epoch 15/30 done
+  epoch 16/30 done
+  epoch 17/30 done
+  epoch 18/30 done
+  epoch 19/30 done
+  epoch 20/30 done
+  epoch 21/30 done
+  epoch 22/30 done
+  epoch 23/30 done
+  epoch 24/30 done
+  epoch 25/30 done
+  epoch 26/30 done
+  epoch 27/30 done
+  epoch 28/30 done
+  epoch 29/30 done
+  epoch 30/30 done
+RESULT {"net": "TFC", "method": "qat", "w": 2, "a": 1, "acc": 95.65, "epochs": 30, "seconds": 140, "onnx": "rq1/tfc_qat_w2a1_export.onnx", "time": "2026-11-20 23:44"}

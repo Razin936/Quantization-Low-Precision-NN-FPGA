@@ -1,0 +1,25 @@
+{"net": "TFC", "method": "fp32", "w": 32, "a": 32, "acc": 97.51, "epochs": 10, "seconds": 31, "time": "2026-11-20 09:52"}
+{"net": "TFC", "method": "ptq-minmax", "w": 8, "a": 8, "acc": 97.52, "seconds": 1, "onnx": "rq1/tfc_ptq-minmax_w8a8_export.onnx", "time": "2026-11-20 09:52"}
+{"net": "TFC", "method": "ptq-gptq", "w": 8, "a": 8, "acc": 97.51, "seconds": 3, "onnx": "rq1/tfc_ptq-gptq_w8a8_export.onnx", "time": "2026-11-20 09:52"}
+{"net": "TFC", "method": "qat", "w": 8, "a": 8, "acc": 97.55, "epochs": 5, "seconds": 31, "onnx": "rq1/tfc_qat_w8a8_export.onnx", "time": "2026-11-20 09:53"}
+{"net": "TFC", "method": "ptq-minmax", "w": 4, "a": 4, "acc": 97.27, "seconds": 2, "onnx": "rq1/tfc_ptq-minmax_w4a4_export.onnx", "time": "2026-11-20 09:53"}
+{"net": "TFC", "method": "ptq-gptq", "w": 4, "a": 4, "acc": 97.17, "seconds": 3, "onnx": "rq1/tfc_ptq-gptq_w4a4_export.onnx", "time": "2026-11-20 09:53"}
+{"net": "TFC", "method": "qat", "w": 4, "a": 4, "acc": 97.49, "epochs": 5, "seconds": 33, "onnx": "rq1/tfc_qat_w4a4_export.onnx", "time": "2026-11-20 09:54"}
+{"net": "TFC", "method": "ptq-minmax", "w": 2, "a": 2, "acc": 15.47, "seconds": 1, "onnx": "rq1/tfc_ptq-minmax_w2a2_export.onnx", "time": "2026-11-20 09:54"}
+{"net": "TFC", "method": "ptq-gptq", "w": 2, "a": 2, "acc": 54.46, "seconds": 2, "onnx": "rq1/tfc_ptq-gptq_w2a2_export.onnx", "time": "2026-11-20 09:54"}
+{"net": "TFC", "method": "qat", "w": 2, "a": 2, "acc": 85.12, "epochs": 5, "seconds": 32, "onnx": "rq1/tfc_qat_w2a2_export.onnx", "time": "2026-11-20 09:54"}
+{"net": "TFC", "method": "qat", "w": 2, "a": 1, "acc": 19.13, "epochs": 5, "seconds": 27, "onnx": "rq1/tfc_qat_w2a1_export.onnx", "time": "2026-11-20 09:55"}
+{"net": "TFC", "method": "qat", "w": 2, "a": 2, "acc": 97.09, "epochs": 30, "seconds": 158, "onnx": "rq1/tfc_qat_w2a2_export.onnx", "time": "2026-11-20 10:00"}
+{"net": "CNV", "method": "fp32", "w": 32, "a": 32, "acc": 90.7, "epochs": 30, "seconds": 2834, "time": "2026-11-20 13:59"}
+{"net": "CNV", "method": "ptq-minmax", "w": 8, "a": 8, "acc": 90.65, "seconds": 15, "onnx": "rq1/cnv_ptq-minmax_w8a8_export.onnx", "time": "2026-11-20 13:59"}
+{"net": "CNV", "method": "ptq-gptq", "w": 8, "a": 8, "acc": 90.69, "seconds": 35, "onnx": "rq1/cnv_ptq-gptq_w8a8_export.onnx", "time": "2026-11-20 14:00"}
+{"net": "CNV", "method": "ptq-minmax", "w": 4, "a": 4, "acc": 85.99, "seconds": 18, "onnx": "rq1/cnv_ptq-minmax_w4a4_export.onnx", "time": "2026-11-20 14:00"}
+{"net": "CNV", "method": "ptq-gptq", "w": 4, "a": 4, "acc": 79.96, "seconds": 30, "onnx": "rq1/cnv_ptq-gptq_w4a4_export.onnx", "time": "2026-11-20 14:01"}
+{"net": "CNV", "method": "ptq-minmax", "w": 2, "a": 2, "acc": 10.0, "seconds": 18, "onnx": "rq1/cnv_ptq-minmax_w2a2_export.onnx", "time": "2026-11-20 14:01"}
+{"net": "CNV", "method": "ptq-gptq", "w": 2, "a": 2, "acc": 10.27, "seconds": 38, "onnx": "rq1/cnv_ptq-gptq_w2a2_export.onnx", "time": "2026-11-20 14:02"}
+{"net": "CNV", "method": "qat", "w": 8, "a": 8, "acc": 90.39, "epochs": 3, "lr": 0.005, "seconds": 451, "onnx": "rq1/cnv_qat_w8a8_export.onnx", "time": "2026-11-20 14:10"}
+{"net": "CNV", "method": "qat", "w": 4, "a": 4, "acc": 90.51, "epochs": 10, "lr": 0.01, "seconds": 1607, "onnx": "rq1/cnv_qat_w4a4_export.onnx", "time": "2026-11-20 14:36"}
+{"net": "CNV", "method": "qat", "w": 2, "a": 2, "acc": 10.0, "epochs": 20, "lr": 0.02, "seconds": 3145, "onnx": "rq1/cnv_qat_w2a2_export.onnx", "time": "2026-11-20 15:29"}
+{"net": "CNV", "method": "qat", "w": 2, "a": 2, "acc": 10.0, "epochs": 20, "lr": 0.002, "seconds": 2892, "onnx": "rq1/cnv_qat_w2a2_export.onnx", "time": "2026-11-20 16:30"}
+{"net": "TFC", "method": "qat", "w": 2, "a": 1, "acc": 95.65, "epochs": 30, "seconds": 140, "onnx": "rq1/tfc_qat_w2a1_export.onnx", "time": "2026-11-20 23:44"}
+{"net": "CNV", "method": "qat-ave", "w": 2, "a": 2, "acc": 87.46, "epochs": 20, "lr": 0.01, "seconds": 2806, "onnx": "rq1/cnv_qat-ave_w2a2_export.onnx", "time": "2026-11-21 00:31"}

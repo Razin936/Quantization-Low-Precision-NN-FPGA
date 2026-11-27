@@ -1,0 +1,13 @@
+nohup: ignoring input
+[NbConvertApp] Converting notebook notebooks/end2end_example/bnn-pynq/tfc_end2end_example.ipynb to notebook
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[W1118 22:14:30.903930096 export.cpp:595] Warning: Custom opset domain: 'qonnx.custom_op.general' provided is not used in the model. Please verify custom opset domain names. (function GraphEncoder)
+[W1118 22:14:46.638023920 export.cpp:595] Warning: Custom opset domain: 'qonnx.custom_op.general' provided is not used in the model. Please verify custom opset domain names. (function GraphEncoder)
+[NbConvertApp] Writing 90649 bytes to /home/shale/finn_builds/tfc_smoke_test.ipynb

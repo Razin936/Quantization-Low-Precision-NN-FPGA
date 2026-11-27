@@ -1,0 +1,26 @@
+{
+  "Pool_hls_0": {
+    "BRAM_18K": "2",
+    "FF": "231",
+    "LUT": "684",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "0"
+  },
+  "Pool_hls_1": {
+    "BRAM_18K": "2",
+    "FF": "228",
+    "LUT": "665",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "0"
+  },
+  "LabelSelect_hls_0": {
+    "BRAM_18K": "0",
+    "FF": "42",
+    "LUT": "176",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "0"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "StreamingFIFO_rtl_0": 0,
+  "Thresholding_rtl_0": 784,
+  "StreamingFIFO_rtl_1": 0,
+  "StreamingDataWidthConverter_rtl_0": 784,
+  "StreamingFIFO_rtl_2": 0,
+  "MVAU_hls_0": 896,
+  "StreamingFIFO_rtl_3": 0,
+  "StreamingDataWidthConverter_rtl_1": 64,
+  "StreamingFIFO_rtl_4": 0,
+  "MVAU_hls_1": 512,
+  "StreamingFIFO_rtl_5": 0,
+  "StreamingDataWidthConverter_rtl_2": 64,
+  "StreamingFIFO_rtl_6": 0,
+  "MVAU_hls_2": 512,
+  "StreamingFIFO_rtl_7": 0,
+  "MVAU_hls_3": 640,
+  "StreamingFIFO_rtl_8": 0,
+  "LabelSelect_hls_0": 11,
+  "StreamingFIFO_rtl_9": 0
+}

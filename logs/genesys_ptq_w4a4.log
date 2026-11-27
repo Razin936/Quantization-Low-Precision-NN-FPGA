@@ -1,0 +1,31 @@
+/home/shale/finn/deps/brevitas/src/brevitas/graph/equalize.py:70: UserWarning: fast_hadamard_transform package not found, using standard pytorch kernels
+  warnings.warn("fast_hadamard_transform package not found, using standard pytorch kernels")
+IN : /home/shale/finn_builds/rq1/tfc_ptq-minmax_w4a4_export.onnx
+OUT: /home/shale/finn_builds/tfc_ptq-minmax_w4a4_genesyszu5ev_fps100000
+Building dataflow accelerator from /home/shale/finn_builds/rq1/tfc_ptq-minmax_w4a4_export.onnx
+Intermediate outputs will be generated in /home/shale/finn_builds
+Final outputs will be generated in /home/shale/finn_builds/tfc_ptq-minmax_w4a4_genesyszu5ev_fps100000
+Build log is at /home/shale/finn_builds/tfc_ptq-minmax_w4a4_genesyszu5ev_fps100000/build_dataflow.log
+======================================================================
+FINN Build Configuration Check Report
+======================================================================
+Timestamp: 2026-11-26T13:14:52.448584
+Vivado: 2024.2
+----------------------------------------------------------------------
+
+WARNINGS:
+  [!] standalone_thresholds: standalone_thresholds=False: MatMul+MultiThreshold patterns will be fused into MVAU with output activation, which cannot use RTL MVAU. In those cases HLS MVAU will be used instead
+      -> Set standalone_thresholds=True if you want to make sure to always get the RTL MVAU implementation
+
+SUMMARY: 0 errors, 1 warnings, 0 info
+======================================================================
+Configuration check report saved to: /home/shale/finn_builds/tfc_ptq-minmax_w4a4_genesyszu5ev_fps100000/config_check_report.txt
+Running step: phase_prepare_model [1/6]
+[W1126 13:14:52.496747834 export.cpp:595] Warning: Custom opset domain: 'qonnx.custom_op.general' provided is not used in the model. Please verify custom opset domain names. (function GraphEncoder)
+Running step: phase_optimize_model [2/6]
+Running step: phase_convert_to_hardware [3/6]
+Running step: phase_optimize_hardware [4/6]
+Running step: phase_build_hardware [5/6]
+Running step: phase_generate_outputs [6/6]
+Completed successfully
+45 Python warnings, in /home/shale/finn_builds/tfc_ptq-minmax_w4a4_genesyszu5ev_fps100000/build_dataflow.log

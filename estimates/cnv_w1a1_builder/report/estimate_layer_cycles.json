@@ -1,0 +1,21 @@
+{
+  "Thresholding_rtl_0": 3072,
+  "ConvolutionInputGenerator_rtl_0": 8167,
+  "MVAU_hls_0": 7200,
+  "ConvolutionInputGenerator_rtl_1": 7119,
+  "MVAU_hls_1": 6272,
+  "Pool_hls_0": 6508,
+  "ConvolutionInputGenerator_rtl_2": 5308,
+  "MVAU_hls_2": 9216,
+  "ConvolutionInputGenerator_rtl_3": 7416,
+  "MVAU_hls_3": 6400,
+  "Pool_hls_1": 7108,
+  "ConvolutionInputGenerator_rtl_4": 6016,
+  "MVAU_hls_4": 9216,
+  "ConvolutionInputGenerator_rtl_5": 4608,
+  "MVAU_hls_5": 9216,
+  "MVAU_hls_6": 8192,
+  "MVAU_hls_7": 8192,
+  "MVAU_hls_8": 5120,
+  "LabelSelect_hls_0": 11
+}

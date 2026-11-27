@@ -1,0 +1,7 @@
+the_ROM_image:
+{
+  [bootloader, destination_cpu=a53-0] /home/shale/genesys_sys/vitis_tfc_ptqminmax_w4a4/plat/export/plat/sw/plat/boot/fsbl.elf
+  [pmufw_image] /home/shale/genesys_sys/vitis_tfc_ptqminmax_w4a4/plat/export/plat/sw/plat/standalone_domain/qemu/pmufw.elf
+  [destination_device=pl] /home/shale/genesys_sys/boot_tfc_ptqminmax_w4a4/tfc_ptqminmax_w4a4.bit
+  [destination_cpu=a53-0, exception_level=el-3, trustzone] /home/shale/genesys_sys/vitis_tfc_ptqminmax_w4a4/finn_test/Debug/finn_test.elf
+}

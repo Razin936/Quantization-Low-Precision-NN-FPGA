@@ -1,0 +1,7 @@
+{
+  "critical_path_cycles": 1452652,
+  "max_cycles": 106624,
+  "max_cycles_node_name": "StreamingDataWidthConverter_rtl_2",
+  "estimated_throughput_fps": 937.875150060024,
+  "estimated_latency_ns": 14526520.0
+}

@@ -1,0 +1,4 @@
+Saved: Thu Nov 26 17:06:48 CET 2026
+FINN commit: 2985f58fa
+vivado v2024.2 (64-bit)
+Python 3.12.16

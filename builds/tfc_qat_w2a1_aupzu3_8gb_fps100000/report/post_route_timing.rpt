@@ -1,0 +1,522 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date              : Sat Nov 21 01:05:00 2026
+| Host              : Jubair running 64-bit Ubuntu 22.04.5 LTS
+| Command           : report_timing_summary -file timing_summary_routed.rpt
+| Design            : finn_link_wrapper
+| Device            : xczu3eg-sfvc784
+| Speed File        : -2  PRODUCTION 1.30 05-15-2022
+| Design State      : Physopt postRoute
+| Temperature Grade : E
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+  Inter-SLR Compensation                     :  Conservative
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+Rule     Severity  Description                   Violations  
+-------  --------  ----------------------------  ----------  
+LUTAR-1  Warning   LUT drives async reset alert  3           
+
+Note: This report is based on the most recent report_methodology run and may not be up-to-date. Run report_methodology on the current design for the latest report.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (0)
+6. checking no_output_delay (0)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (0)
+------------------------------
+ There are 0 input ports with no input delay specified.
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (0)
+-------------------------------
+ There are 0 ports with no output delay specified.
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      4.124        0.000                      0                63762        0.011        0.000                      0                63762        3.500        0.000                       0                 25498  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock     Waveform(ns)       Period(ns)      Frequency(MHz)
+-----     ------------       ----------      --------------
+clk_pl_0  {0.000 5.000}      10.000          100.000         
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+clk_pl_0            4.124        0.000                      0                63666        0.011        0.000                      0                63666        3.500        0.000                       0                 25498  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group         From Clock         To Clock               WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------         ----------         --------               -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+**async_default**  clk_pl_0           clk_pl_0                 8.753        0.000                      0                   96        0.206        0.000                      0                   96  
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  clk_pl_0
+  To Clock:  clk_pl_0
+
+Setup :            0  Failing Endpoints,  Worst Slack        4.124ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.011ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack        3.500ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             4.124ns  (required time - arrival time)
+  Source:                 finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/ap_phi_reg_pp0_iter2_inElem_2_reg_667_reg[370]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10_reg[16]/D
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_pl_0 rise@10.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        5.690ns  (logic 1.626ns (28.576%)  route 4.064ns (71.424%))
+  Logic Levels:           16  (CARRY8=7 LUT3=5 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.081ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.633ns = ( 11.633 - 10.000 ) 
+    Source Clock Delay      (SCD):    1.865ns
+    Clock Pessimism Removal (CPR):    0.151ns
+  Clock Uncertainty:      0.130ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.250ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.666ns (routing 0.591ns, distribution 1.075ns)
+  Clock Net Delay (Destination): 1.473ns (routing 0.533ns, distribution 0.940ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  finn_link_i/zynq_ps/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.171     0.171    finn_link_i/zynq_ps/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y58        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.028     0.199 r  finn_link_i/zynq_ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X0Y1 (CLOCK_ROOT)    net (fo=25498, routed)       1.666     1.865    finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/ap_clk
+    SLICE_X9Y140         FDRE                                         r  finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/ap_phi_reg_pp0_iter2_inElem_2_reg_667_reg[370]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X9Y140         FDRE (Prop_BFF_SLICEM_C_Q)
+                                                      0.078     1.943 r  finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/ap_phi_reg_pp0_iter2_inElem_2_reg_667_reg[370]/Q
+                         net (fo=6, routed)           0.270     2.213    finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/mul_8ns_2s_10_1_1_U48/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10[16]_i_831[2]
+    SLICE_X12Y144        LUT4 (Prop_H5LUT_SLICEL_I0_O)
+                                                      0.096     2.309 r  finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/mul_8ns_2s_10_1_1_U48/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10[16]_i_1271/O
+                         net (fo=1, routed)           0.173     2.482    finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/mul_8ns_2s_10_1_1_U48/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10[16]_i_1271_n_0
+    SLICE_X12Y144        LUT5 (Prop_B6LUT_SLICEL_I0_O)
+                                                      0.090     2.572 r  finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/mul_8ns_2s_10_1_1_U48/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10[16]_i_1249/O
+                         net (fo=3, routed)           0.200     2.772    finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/mul_ln53_46_fu_2723_p2[5]
+    SLICE_X13Y145        LUT3 (Prop_C6LUT_SLICEL_I0_O)
+                                                      0.146     2.918 r  finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10[16]_i_1102/O
+                         net (fo=1, routed)           0.151     3.069    finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10[16]_i_1102_n_0
+    SLICE_X13Y146        CARRY8 (Prop_CARRY8_SLICEL_DI[6]_O[7])
+                                                      0.089     3.158 r  finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10_reg[16]_i_828/O[7]
+                         net (fo=3, routed)           0.593     3.751    finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10_reg[16]_i_828_n_8
+    SLICE_X13Y158        LUT6 (Prop_H6LUT_SLICEL_I3_O)
+                                                      0.124     3.875 r  finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10[16]_i_578/O
+                         net (fo=1, routed)           0.010     3.885    finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10[16]_i_578_n_0
+    SLICE_X13Y158        CARRY8 (Prop_CARRY8_SLICEL_S[7]_O[7])
+                                                      0.054     3.939 r  finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10_reg[16]_i_379/O[7]
+                         net (fo=3, routed)           0.327     4.267    finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10_reg[16]_i_379_n_8
+    SLICE_X10Y161        LUT3 (Prop_E6LUT_SLICEL_I0_O)
+                                                      0.123     4.390 r  finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10[16]_i_162/O
+                         net (fo=1, routed)           0.356     4.746    finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10[16]_i_162_n_0
+    SLICE_X10Y160        CARRY8 (Prop_CARRY8_SLICEL_DI[0]_O[2])
+                                                      0.108     4.854 r  finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10_reg[16]_i_105/O[2]
+                         net (fo=3, routed)           0.361     5.215    finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10_reg[16]_i_105_n_13
+    SLICE_X10Y146        LUT3 (Prop_F6LUT_SLICEL_I0_O)
+                                                      0.049     5.264 r  finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10[16]_i_28/O
+                         net (fo=1, routed)           0.197     5.461    finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10[16]_i_28_n_0
+    SLICE_X9Y146         CARRY8 (Prop_CARRY8_SLICEM_DI[3]_O[4])
+                                                      0.147     5.608 r  finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10_reg[16]_i_20/O[4]
+                         net (fo=4, routed)           0.569     6.177    finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/sext_ln53_162_fu_3488_p1[12]
+    SLICE_X18Y145        LUT3 (Prop_B6LUT_SLICEL_I2_O)
+                                                      0.036     6.213 r  finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10[16]_i_8/O
+                         net (fo=1, routed)           0.243     6.456    finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10[16]_i_8_n_0
+    SLICE_X19Y145        CARRY8 (Prop_CARRY8_SLICEM_DI[4]_O[6])
+                                                      0.115     6.571 r  finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10_reg[16]_i_5/O[6]
+                         net (fo=4, routed)           0.393     6.964    finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10_reg[16]_i_5_n_9
+    SLICE_X20Y131        LUT3 (Prop_C6LUT_SLICEM_I0_O)
+                                                      0.051     7.015 r  finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10[15]_i_28/O
+                         net (fo=1, routed)           0.161     7.176    finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10[15]_i_28_n_0
+    SLICE_X21Y131        LUT6 (Prop_G6LUT_SLICEL_I2_O)
+                                                      0.149     7.325 r  finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10[15]_i_11/O
+                         net (fo=1, routed)           0.008     7.333    finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10[15]_i_11_n_0
+    SLICE_X21Y131        CARRY8 (Prop_CARRY8_SLICEL_S[6]_CO[7])
+                                                      0.115     7.448 r  finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10_reg[15]_i_1/CO[7]
+                         net (fo=1, routed)           0.026     7.474    finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10_reg[15]_i_1_n_0
+    SLICE_X21Y132        CARRY8 (Prop_CARRY8_SLICEL_CI_O[0])
+                                                      0.056     7.530 r  finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10_reg[16]_i_2/O[0]
+                         net (fo=1, routed)           0.025     7.555    finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/add_ln53_55_fu_3492_p2[16]
+    SLICE_X21Y132        FDRE                                         r  finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10_reg[16]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                     10.000    10.000 r  
+    PS8_X0Y0             PS8                          0.000    10.000 r  finn_link_i/zynq_ps/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.135    10.135    finn_link_i/zynq_ps/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y58        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.025    10.160 r  finn_link_i/zynq_ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X0Y1 (CLOCK_ROOT)    net (fo=25498, routed)       1.473    11.633    finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/ap_clk
+    SLICE_X21Y132        FDRE                                         r  finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10_reg[16]/C
+                         clock pessimism              0.151    11.784    
+                         clock uncertainty           -0.130    11.654    
+    SLICE_X21Y132        FDRE (Setup_AFF_SLICEL_C_D)
+                                                      0.025    11.679    finn_link_i/StreamingDataflowPartition_1/inst/StreamingDataflowPartition_1_MVAU_hls_0/StreamingDataflowPartition_1_MVAU_hls_0/inst/Matrix_Vector_Activate_Stream_Batch_U0/void_Matrix_Vector_Activate_Stream_Batch_stream_stream_stream_ThresholdsActiv_10_reg[16]
+  -------------------------------------------------------------------
+                         required time                         11.679    
+                         arrival time                          -7.555    
+  -------------------------------------------------------------------
+                         slack                                  4.124    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.011ns  (arrival time - required time)
+  Source:                 <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            <hidden>
+                            (rising edge-triggered cell RAMD32 clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_pl_0 rise@0.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        0.239ns  (logic 0.058ns (24.268%)  route 0.181ns (75.732%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.150ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.893ns
+    Source Clock Delay      (SCD):    1.593ns
+    Clock Pessimism Removal (CPR):    0.150ns
+  Clock Net Delay (Source):      1.433ns (routing 0.533ns, distribution 0.900ns)
+  Clock Net Delay (Destination): 1.694ns (routing 0.591ns, distribution 1.103ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  finn_link_i/zynq_ps/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.135     0.135    finn_link_i/zynq_ps/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y58        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.025     0.160 r  finn_link_i/zynq_ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X0Y1 (CLOCK_ROOT)    net (fo=25498, routed)       1.433     1.593    <hidden>
+    SLICE_X4Y8           FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+    SLICE_X4Y8           FDRE (Prop_DFF_SLICEM_C_Q)
+                                                      0.058     1.651 r  <hidden>
+                         net (fo=1, routed)           0.181     1.832    <hidden>
+    SLICE_X5Y7           RAMD32                                       r  <hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  finn_link_i/zynq_ps/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.171     0.171    finn_link_i/zynq_ps/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y58        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.028     0.199 r  finn_link_i/zynq_ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X0Y1 (CLOCK_ROOT)    net (fo=25498, routed)       1.694     1.893    <hidden>
+    SLICE_X5Y7           RAMD32                                       r  <hidden>
+                         clock pessimism             -0.150     1.743    
+    SLICE_X5Y7           RAMD32 (Hold_F5LUT_SLICEM_CLK_I)
+                                                      0.078     1.821    <hidden>
+  -------------------------------------------------------------------
+                         required time                         -1.821    
+                         arrival time                           1.832    
+  -------------------------------------------------------------------
+                         slack                                  0.011    
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         clk_pl_0
+Waveform(ns):       { 0.000 5.000 }
+Period(ns):         10.000
+Sources:            { finn_link_i/zynq_ps/inst/PS8_i/PLCLK[0] }
+
+Check Type        Corner  Lib Pin          Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location  Pin
+Min Period        n/a     PS8/MAXIGP0ACLK  n/a            3.000         10.000      7.000      PS8_X0Y0  finn_link_i/zynq_ps/inst/PS8_i/MAXIGP0ACLK
+Low Pulse Width   Slow    PS8/MAXIGP0ACLK  n/a            1.500         5.000       3.500      PS8_X0Y0  finn_link_i/zynq_ps/inst/PS8_i/MAXIGP0ACLK
+High Pulse Width  Slow    PS8/MAXIGP0ACLK  n/a            1.500         5.000       3.500      PS8_X0Y0  finn_link_i/zynq_ps/inst/PS8_i/MAXIGP0ACLK
+
+
+
+---------------------------------------------------------------------------------------------------
+Path Group:  **async_default**
+From Clock:  clk_pl_0
+  To Clock:  clk_pl_0
+
+Setup :            0  Failing Endpoints,  Worst Slack        8.753ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.206ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             8.753ns  (required time - arrival time)
+  Source:                 <hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            <hidden>
+                            (recovery check against rising-edge clock clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_pl_0 rise@10.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        1.009ns  (logic 0.171ns (16.950%)  route 0.838ns (83.050%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        -0.042ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.581ns = ( 11.581 - 10.000 ) 
+    Source Clock Delay      (SCD):    1.820ns
+    Clock Pessimism Removal (CPR):    0.197ns
+  Clock Uncertainty:      0.130ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.250ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.621ns (routing 0.591ns, distribution 1.030ns)
+  Clock Net Delay (Destination): 1.421ns (routing 0.533ns, distribution 0.888ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  finn_link_i/zynq_ps/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.171     0.171    finn_link_i/zynq_ps/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y58        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.028     0.199 r  finn_link_i/zynq_ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X0Y1 (CLOCK_ROOT)    net (fo=25498, routed)       1.621     1.820    <hidden>
+    SLICE_X2Y71          FDPE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+    SLICE_X2Y71          FDPE (Prop_AFF2_SLICEL_C_Q)
+                                                      0.081     1.901 f  <hidden>
+                         net (fo=3, routed)           0.242     2.143    <hidden>
+    SLICE_X2Y71          LUT3 (Prop_E6LUT_SLICEL_I2_O)
+                                                      0.090     2.233 f  <hidden>
+                         net (fo=32, routed)          0.596     2.829    <hidden>
+    SLICE_X1Y73          FDCE                                         f  <hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                     10.000    10.000 r  
+    PS8_X0Y0             PS8                          0.000    10.000 r  finn_link_i/zynq_ps/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.135    10.135    finn_link_i/zynq_ps/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y58        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.025    10.160 r  finn_link_i/zynq_ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X0Y1 (CLOCK_ROOT)    net (fo=25498, routed)       1.421    11.581    <hidden>
+    SLICE_X1Y73          FDCE                                         r  <hidden>
+                         clock pessimism              0.197    11.778    
+                         clock uncertainty           -0.130    11.648    
+    SLICE_X1Y73          FDCE (Recov_AFF_SLICEM_C_CLR)
+                                                     -0.066    11.582    <hidden>
+  -------------------------------------------------------------------
+                         required time                         11.582    
+                         arrival time                          -2.829    
+  -------------------------------------------------------------------
+                         slack                                  8.753    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.206ns  (arrival time - required time)
+  Source:                 <hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            <hidden>
+                            (removal check against rising-edge clock clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Removal (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk_pl_0 rise@0.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        0.238ns  (logic 0.075ns (31.483%)  route 0.163ns (68.517%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        0.052ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.164ns
+    Source Clock Delay      (SCD):    1.008ns
+    Clock Pessimism Removal (CPR):    0.104ns
+  Clock Net Delay (Source):      0.897ns (routing 0.324ns, distribution 0.573ns)
+  Clock Net Delay (Destination): 1.026ns (routing 0.365ns, distribution 0.661ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  finn_link_i/zynq_ps/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.094     0.094    finn_link_i/zynq_ps/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y58        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.017     0.111 r  finn_link_i/zynq_ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X0Y1 (CLOCK_ROOT)    net (fo=25498, routed)       0.897     1.008    <hidden>
+    SLICE_X8Y48          FDPE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+    SLICE_X8Y48          FDPE (Prop_AFF2_SLICEL_C_Q)
+                                                      0.040     1.048 f  <hidden>
+                         net (fo=3, routed)           0.050     1.098    <hidden>
+    SLICE_X7Y48          LUT3 (Prop_E6LUT_SLICEL_I2_O)
+                                                      0.035     1.133 f  <hidden>
+                         net (fo=32, routed)          0.113     1.246    <hidden>
+    SLICE_X9Y48          FDPE                                         f  <hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  finn_link_i/zynq_ps/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.120     0.120    finn_link_i/zynq_ps/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y58        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.018     0.138 r  finn_link_i/zynq_ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X0Y1 (CLOCK_ROOT)    net (fo=25498, routed)       1.026     1.164    <hidden>
+    SLICE_X9Y48          FDPE                                         r  <hidden>
+                         clock pessimism             -0.104     1.060    
+    SLICE_X9Y48          FDPE (Remov_BFF2_SLICEM_C_PRE)
+                                                     -0.020     1.040    <hidden>
+  -------------------------------------------------------------------
+                         required time                         -1.040    
+                         arrival time                           1.246    
+  -------------------------------------------------------------------
+                         slack                                  0.206    
+
+
+
+
+
