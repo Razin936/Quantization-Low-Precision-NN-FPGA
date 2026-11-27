@@ -30,3 +30,5 @@ Thumbs.db
 .vscode/
 
 vivado*.log
+
+!images/vivado_vitis/
