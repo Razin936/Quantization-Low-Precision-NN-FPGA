@@ -4,6 +4,18 @@ Post-training quantization (PTQ) vs. quantization-aware training (QAT), measured
 Networks are trained and quantized with **Brevitas**, compiled to dataflow accelerators with **FINN**, and synthesized with **Vivado 2024.2** (AMD Zynq UltraScale+).
 
 
+## Hardware
+
+- **Board:** Digilent Genesys ZU-5EV (Zynq UltraScale+ XCZU5EV-1SFVC784E, Rev D)
+- **Second target (resource comparison):** AUP-ZU3 (ZU3EG)
+- **Tools:** FINN, Brevitas, Vivado/Vitis 2024.2
+
+## Screenshots
+
+- Vivado / Vitis: see [`images/vivado_vitis`](images/vivado_vitis)
+- On-board results: see [`images/hardware`](images/hardware)
+
+
 ## Questions
 
 1. **RQ1 (PTQ vs. QAT at equal accuracy):** how many bits does each method need to stay within 1 point of the FP32 baseline, and what does that cost on the FPGA (LUT, BRAM, DSP, Fmax, power)?
