@@ -3,18 +3,49 @@
 Post-training quantization (PTQ) vs. quantization-aware training (QAT), measured on real FPGA hardware cost.
 Networks are trained and quantized with **Brevitas**, compiled to dataflow accelerators with **FINN**, and synthesized with **Vivado 2024.2** (AMD Zynq UltraScale+).
 
-
 ## Hardware
 
 - **Board:** Digilent Genesys ZU-5EV (Zynq UltraScale+ XCZU5EV-1SFVC784E, Rev D)
 - **Second target (resource comparison):** AUP-ZU3 (ZU3EG)
 - **Tools:** FINN, Brevitas, Vivado/Vitis 2024.2
 
+## Results on the Genesys ZU-5EV
+
+Full system (ARM + AXI DMA + FINN accelerator), post-route, 100 MHz clock, Vivado 2024.2:
+
+| | QAT W2A2 | PTQ W4A4 |
+|---|---|---|
+| CLB LUTs | 9,655 | 12,529 (+30%) |
+| CLB registers | 17,805 | 19,257 |
+| Block RAM tiles | 7.5 | 10.5 (+40%) |
+| DSPs | 0 | 1 |
+| Worst setup slack (WNS) | +3.863 ns | +2.878 ns |
+| Worst hold slack (WHS) | +0.011 ns | +0.012 ns |
+
+All timing constraints are met for both designs. Text reports: [`genesys/reports_qat`](genesys/reports_qat), [`genesys/reports_ptq`](genesys/reports_ptq).
+
 ## Screenshots
 
-- Vivado / Vitis: see [`images/vivado_vitis`](images/vivado_vitis)
-- On-board results: see [`images/hardware`](images/hardware)
+**System block design** (Zynq PS, AXI DMA, FINN accelerator):
 
+![Block design](images/vivado_vitis/01_block_design_qat.png)
+
+**Address map** (DMA control registers at 0xA000_0000):
+
+![Address editor](images/vivado_vitis/02c_address_editor_qat.png)
+
+**Placed design on the chip** (QAT W2A2 left, PTQ W4A4 right):
+
+<img src="images/vivado_vitis/05_device_view_qat.png" width="48%"> <img src="images/vivado_vitis/05_device_view_ptq.png" width="48%">
+
+**Utilization and timing:**
+
+![Utilization QAT](images/vivado_vitis/03_utilization_qat.png)
+![Timing QAT](images/vivado_vitis/04_timing_summary_qat.png)
+![Utilization PTQ](images/vivado_vitis/03_utilization_ptq.png)
+![Timing PTQ](images/vivado_vitis/04_timing_summary_ptq.png)
+
+More: [`images/vivado_vitis`](images/vivado_vitis) · On-board results (after the lab test): [`images/hardware`](images/hardware)
 
 ## Questions
 
@@ -71,7 +102,8 @@ builds/       synthesis reports (no bitstreams)
 estimates/    FINN estimates
 accuracy/     accuracy results
 logs/         build and training logs
-genesys/      Vivado/Vitis scripts, C test program, synthesis reports for the Genesys ZU-5EV
+genesys/      Vivado/Vitis scripts, C test program, synthesis and implementation reports for the Genesys ZU-5EV
+images/       Vivado/Vitis screenshots and on-board results
 results_summary.csv   all designs in one table
 versions.txt          tool versions
 ```
