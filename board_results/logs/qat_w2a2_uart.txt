@@ -1,0 +1,33 @@
+=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2026.12.03 11:42:25 =~=~=~=~=~=~=~=~=~=~=~=
+ABC
+==== FINN TFC on Genesys ZU-5EV: bare-metal test ====
+timer: 30000000 counts/s
+first 10: pred  = 7 2 1 0 4 1 4 9 5 9 
+first 10: label = 7 2 1 0 4 1 4 9 5 9 
+DMA ERROR: MM2S_SR=0x00000001 S2MM_SR=0x00000011
+batch run failed
+
+==== FINN TFC on Genesys ZU-5EV: bare-metal test ====
+timer: 30000000 counts/s
+first 10: pred  = 7 2 1 0 4 1 4 9 5 9 
+first 10: label = 7 2 1 0 4 1 4 9 5 9 
+DMA ERROR: MM2S_SR=0x00000001 S2MM_SR=0x00000011
+batch run failed
+
+==== FINN TFC on Genesys ZU-5EV: bare-metal test ====
+timer: 30000000 counts/s
+first 10: pred  = 7 2 1 0 4 1 4 9 5 9 
+first 10: label = 7 2 1 0 4 1 4 9 5 9 
+
+--- accuracy (10,000 MNIST test images) ---
+correct: 9711 / 10000  = 97.11 %
+
+--- throughput (batch of 10000 images, 5 repeats) ---
+avg time: 89626 us   best: 89626 us
+FPS (avg):  111574
+FPS (best): 111574
+
+--- single-image latency (1000 runs, incl. DMA setup) ---
+avg: 35 us   min: 35 us   max: 35 us   (correct 965/1000)
+
+==== DONE ====
